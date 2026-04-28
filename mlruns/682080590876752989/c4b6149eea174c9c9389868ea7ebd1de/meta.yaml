@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/mdrud/OneDrive/Documents/Anti_Gravity/mlops-iris/mlruns/682080590876752989/c4b6149eea174c9c9389868ea7ebd1de/artifacts
+end_time: 1770906497428
+entry_point_name: ''
+experiment_id: '682080590876752989'
+lifecycle_stage: active
+run_id: c4b6149eea174c9c9389868ea7ebd1de
+run_name: svm
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1770906494279
+status: 3
+tags: []
+user_id: mdrud

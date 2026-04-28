@@ -1,0 +1,15 @@
+creation_timestamp: 1770906497385
+current_stage: None
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1770906497385
+model_id: m-72f233983eac481086e45ba1288b824f
+name: IrisClassifier_svm
+run_id: c4b6149eea174c9c9389868ea7ebd1de
+run_link: null
+source: models:/m-72f233983eac481086e45ba1288b824f
+status: READY
+status_message: null
+storage_location: file:C:/Users/mdrud/OneDrive/Documents/Anti_Gravity/mlops-iris/mlruns/682080590876752989/models/m-72f233983eac481086e45ba1288b824f/artifacts
+user_id: null
+version: 1

@@ -1,0 +1,23 @@
+project:
+  name: mlops-iris
+  version: 0.1.0
+
+data:
+  dataset: iris
+  test_size: 0.2
+  random_state: 42
+
+model:
+  logistic_regression:
+    max_iter: 200
+  
+  random_forest:
+    n_estimators: 100
+
+  svm:
+    kernel: rbf 
+
+paths:
+  artifacts: artifacts/
+  logs: logs/
+  

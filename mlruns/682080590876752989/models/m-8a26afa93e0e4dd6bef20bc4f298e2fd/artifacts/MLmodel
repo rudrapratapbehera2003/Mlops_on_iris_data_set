@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/mdrud/OneDrive/Documents/Anti_Gravity/mlops-iris/mlruns/682080590876752989/models/m-8a26afa93e0e4dd6bef20bc4f298e2fd/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.1
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.6.1
+    skops_trusted_types: null
+mlflow_version: 3.9.0
+model_id: m-8a26afa93e0e4dd6bef20bc4f298e2fd
+model_size_bytes: 158475
+model_uuid: m-8a26afa93e0e4dd6bef20bc4f298e2fd
+prompts: null
+run_id: dda51448530f4ff49fa8a9b2b35a972d
+utc_time_created: '2026-02-12 14:28:11.109841'

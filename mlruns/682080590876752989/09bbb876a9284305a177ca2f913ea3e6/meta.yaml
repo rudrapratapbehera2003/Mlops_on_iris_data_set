@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/mdrud/OneDrive/Documents/Anti_Gravity/mlops-iris/mlruns/682080590876752989/09bbb876a9284305a177ca2f913ea3e6/artifacts
+end_time: 1770906497430
+entry_point_name: ''
+experiment_id: '682080590876752989'
+lifecycle_stage: active
+run_id: 09bbb876a9284305a177ca2f913ea3e6
+run_name: iris_multimodel_training
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1770906483245
+status: 3
+tags: []
+user_id: mdrud
