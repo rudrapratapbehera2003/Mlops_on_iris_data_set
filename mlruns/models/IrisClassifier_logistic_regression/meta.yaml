@@ -1,8 +1,0 @@
-aliases:
-  challenger: '1'
-creation_timestamp: 1770906490732
-deployment_job_id: null
-deployment_job_state: null
-description: null
-last_updated_timestamp: 1770922590746
-name: IrisClassifier_logistic_regression
